@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wipe Sperto | شراء حسابات PUBG</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0f14;
+  --card:#121826;
+  --main:#22c55e;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+  --border:#1f2937;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Cairo',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.container{width:90%;max-width:1200px;margin:auto}
+section{padding:80px 0}
+
+header{
+  position:sticky;top:0;
+  background:#0b0f14d8;
+  border-bottom:1px solid var(--border);
+  z-index:99;
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  height:70px;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:900;
+  color:var(--main);
+}
+
+.nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+.nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.nav a:hover{color:#fff}
+
+.btn{
+  background:var(--main);
+  color:#020617;
+  padding:12px 20px;
+  border-radius:999px;
+  font-weight:700;
+  border:none;
+  cursor:pointer;
+}
+
+.hero h1{
+  font-size:clamp(30px,5vw,55px);
+  font-weight:900;
+  margin-bottom:20px;
+}
+
+.hero p{
+  color:var(--muted);
+  max-width:600px;
+  font-size:18px;
+}
+
+.grid{
+  display:grid;
+  gap:25px;
+}
+
+.three{grid-template-columns:repeat(3,1fr)}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:25px;
+}
+
+.card img{
+  width:100%;
+  border-radius:12px;
+  margin-bottom:15px;
+}
+
+.price{
+  color:var(--main);
+  font-size:20px;
+  font-weight:800;
+}
+
+footer{
+  border-top:1px solid var(--border);
+  text-align:center;
+  padding:30px 0;
+  color:var(--muted);
+}
+
+@media(max-width:900px){
+  .three{grid-template-columns:1fr}
+  .nav ul{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">Wipe Sperto</div>
+    <ul>
+      <li><a href="#accounts">الحسابات</a></li>
+      <li><a href="#how">طريقة الشراء</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+    <a class="btn" href="#accounts">شراء الآن</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>شراء وبيع حسابات PUBG موثوقة</h1>
+    <p>
+      حسابات ببجي مضمونة – سكنات نادرة – أسعار تنافسية – تسليم سريع وآمن.
+    </p>
+  </div>
+</section>
+
+<section id="accounts">
+  <div class="container grid three">
+
+    <div class="card">
+      <img src="https://picsum.photos/400/250?1">
+      <h3>حساب ببجي مستوى 70</h3>
+      <p>سكنات أسلحة + رويال باس قديم</p>
+      <p class="price">1200 جنيه</p>
+      <button class="btn buy">شراء الحساب</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/400/250?2">
+      <h3>حساب ببجي مستوى 60</h3>
+      <p>ملابس نادرة + شخصيات</p>
+      <p class="price">900 جنيه</p>
+      <button class="btn buy">شراء الحساب</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/400/250?3">
+      <h3>حساب ببجي مستوى 50</h3>
+      <p>جاهز للعب – تسليم فوري</p>
+      <p class="price">650 جنيه</p>
+      <button class="btn buy">شراء الحساب</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="how">
+  <div class="container grid three">
+    <div class="card">
+      <h3>اختار الحساب</h3>
+      <p>شوف التفاصيل واختار المناسب ليك</p>
+    </div>
+    <div class="card">
+      <h3>تواصل معنا</h3>
+      <p>الدفع والتأكيد عبر واتساب</p>
+    </div>
+    <div class="card">
+      <h3>استلام فوري</h3>
+      <p>بيانات الحساب كاملة وآمنة</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>تواصل معنا</h2>
+    <p class="muted">اضغط شراء وسيتم تحويلك مباشرة</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Wipe Sperto — بيع حسابات PUBG
+</footer>
+
+<script>
+const buttons = document.querySelectorAll('.buy');
+
+buttons.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    alert('🔥 تم اختيار الحساب!\nسيتم تحويلك إلى واتساب لإتمام الشراء');
+    window.open('https://wa.me/201007053750','_blank');
+  });
+});
+</script>
+
+</body>
+</html>
